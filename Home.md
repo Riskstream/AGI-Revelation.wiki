@@ -1,0 +1,5 @@
+Welcome to the AGI-Revelation wiki!
+
+We are rebuilding our AI 'Kyre' architecture to become the foundation for a new AGI called 'Revelation'.  We want to build a foundation that is well beyond current AGI thinking which today is focused on deep learning.  We want our AGI to emulate human cognition in all it's structures.  To do this, we will need to create brand new theoretical constructs about how and what an AGI is or will be.  The foundation we are building will be tested by our AGI designs and will become the foundation of an artificial super intelligence long after we are gone.  
+
+Over the coming weeks we will be adding new architectural elements and eventually code. You can participate by joining the conversation and expanding the push beyond the boundaries of current thinking.  Create a buzz that drives the world to reach out and solve our most difficult problems and along the way you will be inspired to create things that are beneficial to all humanity, not just the privileged few. 
